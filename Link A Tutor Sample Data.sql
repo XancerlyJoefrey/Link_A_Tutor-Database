@@ -69,3 +69,22 @@ UNION ALL SELECT 'tutoring_session', COUNT(*) FROM tutoring_session
 UNION ALL SELECT 'booking', COUNT(*) FROM booking
 UNION ALL SELECT 'payment', COUNT(*) FROM payment
 UNION ALL SELECT 'review', COUNT(*) FROM review;
+
+SHOW tables;
+
+SELECT * from `user`;
+
+SELECT * from `student`;
+
+SELECT * from `user` as a join `student` as b on a.UserID = b.UserID;
+SELECT * from `user` as a Inner join `student` as b on a.UserID = b.UserID;
+SELECT * from `user` as a Left join `student` as b on a.UserID = b.UserID;
+SELECT * from `user` as a Right join `student` as b on a.UserID = b.UserID;
+
+INSERT INTO `user` (Name, Email, Password, Role) VALUES
+('Dave Santillan','Dave.Santillan@linkatutor.com',SHA2('Admin@134',256),'Administrator');
+
+UPDATE `user` set Role = 'Administrator' where UserID >= 7;
+
+DELETE from `user` where UserID in (1, 6, 8);
+
