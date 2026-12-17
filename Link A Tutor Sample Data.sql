@@ -87,4 +87,3 @@ INSERT INTO `user` (Name, Email, Password, Role) VALUES
 UPDATE `user` set Role = 'Administrator' where UserID >= 7;
 
 DELETE from `user` where UserID in (1, 6, 8);
-
